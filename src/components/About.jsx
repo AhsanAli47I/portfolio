@@ -48,7 +48,7 @@ export default function About() {
             {/* ── CV Download ── */}
             <div className="cv-download-wrap rv d2" data-sw="box">
               <a
-                href="/portfolio/docs/ahsan-ali-cv.pdf"
+                href={import.meta.env.BASE_URL + 'docs/ahsan-ali-cv.pdf'}
                 download="Ahsan-Ali-CV.pdf"
                 className="btn-download"
                 aria-label="Download Ahsan Ali CV PDF"
