@@ -10,7 +10,7 @@ export const site = {
     availability: 'Open to freelance projects, collaborations & long-term partnerships',
     headline: ['Code to cloud.', 'Built end to end.'],
     intro: '2 years building and deploying complete web and mobile systems, from backend and database to cloud hosting.',
-    portrait: '/assets/portrait.png',
+    portrait: '/portfolio/assets/portrait.png',
     portraitAlt: 'Ahsan Ali – Full-Stack Developer',
     currentlyBuilding: '',
     statusChips: ['AVAILABLE', 'BUILDING'],
@@ -41,7 +41,7 @@ export const site = {
   visitorCounter: { enabled: false },
   seo: {
     description: 'Ahsan Ali – Full-Stack Developer. MERN, Laravel, React Native, Supabase. Building complete web and mobile systems end to end.',
-    ogImage: '/assets/portrait.png',
+    ogImage: '/portfolio/assets/portrait.png',
   },
   storageKey: 'ahsan-portfolio',
 };
